@@ -9,8 +9,12 @@ Client:
 | ----------- | ------------ | ----- | --------------- |
 | 4bytes      | 1byte        | 1byte | variable length |
 
-Exaple Events:
+Events:
 | Protocol:Position | x       | y      |
+| ----------------- | ------- | ------ |
+| 1byte             | 4bytes  | 4bytes |
+
+| Protocol:Direction| x       | y      |
 | ----------------- | ------- | ------ |
 | 1byte             | 4bytes  | 4bytes |
 ```
